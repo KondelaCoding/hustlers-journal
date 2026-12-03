@@ -18,3 +18,7 @@ Application for all the hustlers that want to monitor their finances, in simpler
 - Assigning various categories and tags to categorise individual transactions
 - A lot of different charts and graphs to visualise the data
 - Export / Import of data to enable deeper analysis
+
+## The code itself
+
+The code will not be structured _perfectly_ I will not even try to do that at this point, it will evolve at its own pace. I will deal with the awfull architecture as long as I don't change it myself.
