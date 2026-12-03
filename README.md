@@ -2,7 +2,9 @@
 
 Application for all the hustlers that want to monitor their finances, in simpler words expense tracker.
 
-> Additionally all of the code was written **BY HAND**, maybe someday there will be a demand for hand crafted code like good old times
+## About the project
+
+**Hustlers Journal** is just a hobby project that will streamline the finance tracking I'm already doing without using a spreadsheet, there is no intention of it going commercial or anything, I wanted something fun to keep my hands busy and not lose any coding skills which is especially easy with AI being so popular and widely used, saying that all of the code was written **BY HAND**, maybe someday there will be a demand for hand crafted code like good old times.
 
 ## Functionality
 
